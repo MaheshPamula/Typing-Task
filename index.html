@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Test</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="box">
+    <h2>Typing Test </h2>
+
+    <div id="text">
+      <b>The sun rises in the east. Birds fly in the sky.<br> 
+      Trees give us fresh air.<br> People enjoy walking in the morning.<br>
+       Nature makes our life healthy and peaceful.<br>
+        Fresh air helps us feel active and calm.</b>
+    </div>
+
+    <textarea id="input" placeholder="Start typing here..."></textarea>
+
+    <div class="info">
+      <p>Time: <span id="time">120</span>s</p>
+      <p>WPM: <span id="wpm">0</span></p>
+      <p>Accuracy: <span id="accuracy">0</span>%</p>
+    </div>
+
+    <button onclick="startTest()">Start Test</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
